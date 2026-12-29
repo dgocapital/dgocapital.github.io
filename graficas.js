@@ -76,7 +76,7 @@
       const f = d.uso !== CAP;
       const k = f ? [[n(d.reto) + ' %', 'de las evaluaciones superadas, en simulación'], [n(d.wr) + ' %', 'operaciones ganadoras'], ['1 a 1', 'riesgo y objetivo iguales'], [d.dias + ' %', 'de los días con operación'], [d.racha, 'pérdidas seguidas en la peor racha'], ['−' + n(d.rdd), 'unidades de riesgo en la peor caída']]
         : [[sg(d.total) + ' %', 'acumulado de 2024 a 2026'], ['−' + n(d.dd, 1) + ' %', 'caída máxima'], [n(d.pf, 2), 'ganados por cada 1 perdido'], [n(d.wr) + ' %', 'operaciones ganadoras'], [d.ops, 'operaciones'], [d.racha, 'pérdidas seguidas en la peor racha']];
-      return `<article class="ficha" id="${d.id}"><div class="f-cab"><div><h3>${d.nombre}</h3><small>${d.mercado}, ${d.estado === 'En vivo' ? 'en vivo en MQL5' : 'resultados simulados'}</small></div><p>${d.frase}</p></div>
+      return `<article class="ficha" id="${d.id}"><div class="f-cab"><div><h3>${d.nombre}</h3><small>${d.mercado}, ${d.estado === 'En vivo' ? 'en vivo en MQL5' : 'resultados simulados'}</small></div><div><p>${d.frase}</p>${d.estado === 'En vivo' ? '<a class="bot lleno" href="https://www.mql5.com/es/signals/2358536" target="_blank" rel="noopener">Ver la cuenta real en MQL5</a>' : ''}</div></div>
         <div class="cifras">${k.map(cif).join('')}</div>
         <div class="grafs"><div><h4>${f ? 'Resultado simulado, en unidades de riesgo' : 'Ganancia simulada acumulada'}</h4></div><div><h4>${f ? 'Aciertos por semestre, en %. La línea marca el 50' : 'Resultado de cada semestre, en %'}</h4></div></div></article>`;
     }).join('');
