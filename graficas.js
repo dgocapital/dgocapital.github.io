@@ -16,7 +16,7 @@
       const P = v.map((x, i) => (i ? 'L' : 'M') + (400 * i / (v.length - 1)).toFixed(1) + ' ' + Y(x)).join('');
       const k = d.uso === CAP ? [[sg(d.total) + ' %', 'acumulado'], ['−' + n(d.dd, 1) + ' %', 'caída máxima'], [n(d.wr) + ' %', 'aciertos']]
         : [[n(d.wr) + ' %', 'aciertos'], [d.dias + ' %', 'días con operación'], [d.racha, 'peor racha de pérdidas']];
-      return `<a href="desarrollos/index.html#${d.id}"><div><h3>${d.nombre}</h3><small>${d.mercado}, simulado</small></div>
+      return `<a href="desarrollos/index.html#${d.id}"><div><h3>${d.nombre}</h3><small>${d.mercado}, simulado${d.estado === 'En vivo' ? '.<br>Mismas operaciones que la cuenta real de mayo a diciembre de 2026' : ''}</small></div>
         <svg viewBox="0 0 400 78" preserveAspectRatio="none" aria-hidden="true"><path d="M0 ${Y(0)}H400" stroke="currentColor" stroke-opacity=".35" vector-effect="non-scaling-stroke"/><path d="${P}" fill="none" stroke="${d.uso === CAP ? '#15140f' : '#ddb748'}" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>${k.map(cif).join('')}</a>`;
     }).join('');
   });

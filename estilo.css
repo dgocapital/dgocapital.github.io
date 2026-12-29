@@ -131,6 +131,7 @@ footer nav { display: flex; flex-wrap: wrap; gap: 4px 24px; align-content: start
 footer nav a { padding: 8px 0; text-underline-offset: 4px; font-size: 15px; }
 .banner { background: var(--tinta); padding: 26px var(--lado) 0; } .banner-wrap { width: 100%; max-width: 728px; overflow: hidden; } .banner-fixed { width: 728px; height: 90px; transform-origin: top left; }
 
+@media (max-width: 1240px) { .meses { margin-top: 26px; } }
 @media (max-width: 960px) {
   .intro, .port-t, .f-cab, .grafs, footer { grid-template-columns: 1fr; }
   .filas a { grid-template-columns: repeat(3, 1fr); } .filas a > :nth-child(1), .filas a > :nth-child(2) { grid-column: 1 / -1; }
