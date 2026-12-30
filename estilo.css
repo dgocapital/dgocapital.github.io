@@ -49,7 +49,7 @@ p { max-width: 64ch; }
 .dato { padding: clamp(26px, 3vw, 44px) var(--lado) 0; display: flex; align-items: flex-end; gap: 10px 22px; flex-wrap: wrap; }
 .dato b { font-size: clamp(56px, 7.4vw, 108px); line-height: .84; font-stretch: 75%; font-weight: 700; letter-spacing: -.03em; }
 .dato span { font-size: 16px; line-height: 1.4; max-width: 34ch; }
-.dato .bot { margin-left: auto; }
+.dato .bot { margin-left: auto; position: relative; z-index: 2; }
 .f-cab .bot { margin-top: 18px; }
 .meses { display: grid; grid-template-columns: repeat(9, 1fr); gap: 3px; margin-top: clamp(-70px, -4vw, 0px); }
 .mes { position: relative; height: clamp(230px, 27vw, 380px); }
